@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="art.css">
+<style>
+:root{--w:1280px;--h:560px}
+.wrap{display:grid;grid-template-columns:1.22fr .78fr;gap:48px;height:100%;align-items:center}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.brand .tile{width:48px;height:48px;padding:9px}
+.brand .name{font-family:var(--mono);font-size:19px;font-weight:600;letter-spacing:-.01em}
+.brand .ver{margin-left:6px}
+h1{font-size:58px;line-height:1.02;letter-spacing:-.035em;font-weight:800;max-width:640px}
+h1 em{font-style:normal;color:var(--red)}
+.sub{margin-top:22px;font-size:19.5px;line-height:1.5;color:var(--ink-2);max-width:580px}
+.chips{display:flex;flex-wrap:nowrap;gap:8px;margin-top:10px;align-items:center}
+.chips .chip{font-size:12.5px;padding:6px 11px}
+.wl{margin-top:28px}
+.chips .lbl{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-right:4px}
+.vault{padding:22px 24px 20px}
+.vault .top{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.vault .path{font-family:var(--mono);font-size:14px;font-weight:600}
+.vault .md{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);border:1px solid var(--line);border-radius:6px;padding:3px 7px}
+.row{display:grid;grid-template-columns:14px 118px 1fr;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px dashed var(--line)}
+.row:last-of-type{border-bottom:0}
+.dot{width:10px;height:10px;border-radius:50%;transform:translateY(1px)}
+.f{font-family:var(--mono);font-size:15px;font-weight:600}
+.d{font-size:14px;color:var(--ink-2);line-height:1.4}
+.d small{display:block;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:3px}
+.sigline{position:absolute;left:64px;bottom:30px}
+.corner{position:absolute;right:64px;bottom:30px;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+</style></head><body><div class="frame"><div class="wrap">
+<div>
+  <div class="brand"><span class="tile"><svg viewBox="67 -1476 1037 1528" width="100%" height="100%" aria-hidden="true"><path transform="scale(1,-1)" fill="currentColor" d="M728 238Q770 312 801.5 407.5Q833 503 844 569Q841 614 828.0 652.5Q815 691 785 725Q757 758 714.5 777.0Q672 796 614 796Q484 796 383.5 654.5Q283 513 283 324Q283 266 291.5 218.5Q300 171 323 131Q345 93 382.5 70.5Q420 48 475 48Q553 48 617.5 102.0Q682 156 728 238ZM459 1329Q460 1309 463.5 1279.5Q467 1250 467 1220Q466 1166 441.5 1134.0Q417 1102 353 1102Q300 1102 273.5 1134.5Q247 1167 247 1210Q247 1249 271.5 1291.5Q296 1334 339 1369Q384 1407 454.5 1431.5Q525 1456 614 1456Q739 1456 827.5 1410.0Q916 1364 974 1286Q1031 1208 1057.5 1108.0Q1084 1008 1084 898Q1084 761 1048.0 596.0Q1012 431 938 298Q845 131 727.5 49.5Q610 -32 474 -32Q289 -32 188.0 83.0Q87 198 87 385Q87 593 230.5 753.0Q374 913 548 913Q671 913 750.5 866.5Q830 820 875 732Q880 776 882.5 819.0Q885 862 885 919Q885 1005 871.0 1094.0Q857 1183 828 1241Q797 1305 744.0 1341.0Q691 1377 612 1377Q558 1377 520.5 1362.0Q483 1347 459 1329Z"/></svg></span><span class="name">pf-vault-memory</span><span class="eyebrow ver" style="text-transform:none;letter-spacing:.08em">v1.2.2 · MIT</span></div>
+  <h1>A second brain for <em>your</em> AI coding agents.</h1>
+  <p class="sub">Every session captures itself into a plain-markdown vault. You decide what becomes the wiki. Your agent reads the map, then the one page it needs.</p>
+  <div class="eyebrow wl">Works with</div><div class="chips"><span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">Gemini · Antigravity</span></div>
+</div>
+<div class="card vault">
+  <div class="top"><span class="path">~/second-brain/</span><span class="md">plain .md · yours</span></div>
+  <div class="row"><span class="dot" style="background:var(--red)"></span><span class="f">KERNEL.md</span><span class="d">Who you are + the map<small>loads in every session</small></span></div>
+  <div class="row"><span class="dot" style="background:var(--teal)"></span><span class="f">wiki/</span><span class="d">Curated, cross-linked pages<small>read on demand, never preloaded</small></span></div>
+  <div class="row"><span class="dot" style="background:var(--silver)"></span><span class="f">state/</span><span class="d">Working state per project<small>loads only inside that project</small></span></div>
+  <div class="row"><span class="dot" style="background:var(--ink-3);opacity:.55"></span><span class="f">raw/inbox/</span><span class="d">Every session, as it happened<small>captured on exit · never deleted</small></span></div>
+</div>
+</div>
+<div class="sig sigline">∂knowledge/∂t <b>&gt; 0</b></div>
+<div class="corner">github.com/panditfloki/pf-vault-memory</div>
+</div></body></html>

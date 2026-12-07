@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="art.css">
+<style>
+:root{--w:1280px;--h:680px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:30px}
+h2{font-size:40px;letter-spacing:-.03em;font-weight:800;margin-top:10px}
+.lede{font-size:17px;color:var(--ink-2);max-width:560px;line-height:1.5;text-align:right}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.loop{padding:26px 28px 24px;position:relative;overflow:hidden}
+.loop::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--acc)}
+.loop h3{display:flex;align-items:baseline;gap:12px;font-size:22px;letter-spacing:-.02em;margin-bottom:20px}
+.loop h3 .tag{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--acc);font-weight:600}
+.step{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start}
+.n{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:14px;
+   background:var(--soft);color:var(--acc)}
+.t{font-size:17px;font-weight:650;letter-spacing:-.01em;line-height:1.3}
+.t code{font-family:var(--mono);font-size:15px;font-weight:600}
+.s{font-size:14px;color:var(--ink-2);margin-top:4px;line-height:1.45}
+.via{display:flex;align-items:center;gap:10px;margin:10px 0 10px 16px;height:30px}
+.via .bar{width:2px;height:100%;background:repeating-linear-gradient(var(--acc) 0 5px,transparent 5px 9px)}
+.via .lbl{font-family:var(--mono);font-size:12.5px;color:var(--acc);background:var(--soft);padding:4px 9px;border-radius:6px;font-weight:500}
+.flush{--acc:var(--red);--soft:var(--red-soft)}
+.recall{--acc:var(--teal);--soft:var(--teal-soft)}
+.band{margin-top:24px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:16px 22px;border:1px dashed var(--line-2);border-radius:14px;background:rgb(255 255 255/.6)}
+.band .k{font-family:var(--mono);font-size:14px;font-weight:600}
+.band .v{font-size:14px;color:var(--ink-2)}
+.band .sync{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+</style></head><body><div class="frame">
+<div class="head">
+  <div><div class="eyebrow">How it works</div><h2>Two loops. One folder.</h2></div>
+  <p class="lede">Capture is automatic. Promotion is yours.<br>Recall reads one page, not the whole brain.</p>
+</div>
+<div class="cols">
+  <div class="card loop flush">
+    <h3><span class="tag">FLUSH</span>knowledge in</h3>
+    <div class="step"><span class="n">1</span><div><div class="t">You work, in any agent</div><div class="s">Claude Code or Codex. No new habit.</div></div></div>
+    <div class="via"><span class="bar"></span><span class="lbl">session ends → capture hook · or /capture</span></div>
+    <div class="step"><span class="n">2</span><div><div class="t"><code>raw/inbox/</code> keeps the session</div><div class="s">Prompts, files touched, the closing answer. Never edited, never deleted.</div></div></div>
+    <div class="via"><span class="bar"></span><span class="lbl">/ingest, when you decide</span></div>
+    <div class="step"><span class="n">3</span><div><div class="t"><code>wiki/</code> grows, cross-linked</div><div class="s">Decisions with their reasons, people, projects. Conflicts are flagged, not overwritten.</div></div></div>
+  </div>
+  <div class="card loop recall">
+    <h3><span class="tag">RECALL</span>knowledge out</h3>
+    <div class="step"><span class="n">1</span><div><div class="t">A new session starts</div><div class="s">On any device where you ran the installer.</div></div></div>
+    <div class="via"><span class="bar"></span><span class="lbl">KERNEL.md + the index map load (about a page)</span></div>
+    <div class="step"><span class="n">2</span><div><div class="t">The agent finds the one page that matters</div><div class="s">The map says where things live. Nothing else is preloaded.</div></div></div>
+    <div class="via"><span class="bar"></span><span class="lbl">reads it from disk, on demand</span></div>
+    <div class="step"><span class="n">3</span><div><div class="t">Answers with a citation</div><div class="s">"Per <code style="font-size:13px">[[Pricing decision]]</code>…" so you can check the source.</div></div></div>
+  </div>
+</div>
+<div class="band"><span class="k">state/&lt;project&gt;.md</span><span class="v">Working state for one project. It loads only inside that project's folder, set up by <span class="mono">/newproject</span>.</span><span class="sync">sync: git · iCloud · Dropbox · Syncthing · Obsidian Sync</span></div>
+</div></body></html>

@@ -1,0 +1,127 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="art.css">
+<style>
+:root{--w:1280px;--h:1070px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:26px}
+h2{font-size:40px;letter-spacing:-.03em;font-weight:800;margin-top:10px}
+.legend{display:flex;gap:18px;font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:22px;height:3px;border-radius:2px;display:inline-block}
+.dia{position:relative;width:1152px;height:596px}
+.col-t{position:absolute;top:0;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.col-t b{color:var(--ink);letter-spacing:.02em;text-transform:none;font-size:13px;margin-left:6px}
+.A{position:absolute;left:0;top:28px;width:300px;height:562px;padding:14px 16px}
+.agent{padding:11px 12px 11px;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin-bottom:9px}
+.agent .nm small{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--red);margin-left:6px;letter-spacing:0}
+.tags .br{flex-basis:100%;height:0}
+.agent .nm{font-weight:700;font-size:15.5px;letter-spacing:-.01em;margin-bottom:7px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tg{font-family:var(--mono);font-size:11.2px;padding:3px 6px;border-radius:5px;background:var(--paper-2);border:1px solid var(--line);color:var(--ink-2);white-space:nowrap}
+.tg.t{color:var(--teal);border-color:rgb(47 136 120/.3)} .tg.r{color:var(--red);border-color:rgb(217 63 42/.3)}
+.A .foot{position:absolute;left:16px;right:16px;bottom:14px;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);line-height:1.5}
+.B{position:absolute;left:372px;width:330px;height:140px;padding:15px 18px;border-left:4px solid var(--acc)}
+.B .k{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--acc)}
+.B .t{font-size:17px;font-weight:700;letter-spacing:-.015em;margin:4px 0 6px}
+.B .s{font-size:13.5px;color:var(--ink-2);line-height:1.45}
+.B .s code{font-family:var(--mono);font-size:12.5px;color:var(--ink)}
+.lt{--acc:var(--teal)} .lr{--acc:var(--red)}
+.C{position:absolute;left:782px;top:28px;width:370px;height:562px}
+.grp{position:absolute;left:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--ink-3);font-weight:600}
+.row{position:absolute;left:16px;width:298px;height:52px;border:1px solid var(--line);border-radius:10px;background:var(--paper);
+     padding:7px 12px;display:flex;flex-direction:column;justify-content:center}
+.row .f{font-family:var(--mono);font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:8px}
+.row .f i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.row .d{font-size:12.3px;color:var(--ink-2);margin-top:2px;padding-left:16px}
+.C .foot{position:absolute;left:16px;right:16px;bottom:12px;font-family:var(--mono);font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line-2);padding-top:9px}
+svg.wires{position:absolute;left:0;top:0;width:1200px;height:600px;overflow:visible;pointer-events:none}
+.lab{font-family:var(--mono);font-size:11.5px;font-weight:600}
+.num{font-family:var(--mono);font-size:12px;font-weight:700;fill:#fff}
+.band{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:15px 20px;border:1.5px dashed var(--line-2);border-radius:14px;background:rgb(255 255 255/.65)}
+.band .n{width:26px;height:26px;border-radius:50%;background:var(--ink-2);color:#fff;font-family:var(--mono);font-size:12px;font-weight:700;display:grid;place-items:center}
+.band p{font-size:14.5px;color:var(--ink-2);line-height:1.5} .band b{color:var(--ink)} .band code{font-family:var(--mono);font-size:13px;color:var(--ink)}
+.hard-t{display:flex;align-items:center;gap:14px;margin:22px 0 12px}
+.hard-t span{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);font-weight:600;white-space:nowrap}
+.hard-t hr{flex:1;border:0;border-top:1px solid var(--line)}
+.hard{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.h{padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}
+.h b{display:block;font-family:var(--mono);font-size:12.5px;color:var(--red);margin-bottom:5px}
+.h p{font-size:12.6px;color:var(--ink-2);line-height:1.42}
+.h code{font-family:var(--mono);font-size:11.5px;color:var(--ink)}
+</style></head><body><div class="frame">
+<div class="head">
+  <div><div class="eyebrow">Architecture</div><h2>Where every piece lives.</h2></div>
+  <div class="legend"><span><i style="background:var(--teal)"></i>knowledge out · recall</span><span><i style="background:var(--red)"></i>knowledge in · flush</span><span><i style="background:repeating-linear-gradient(90deg,var(--ink-3) 0 4px,transparent 4px 7px)"></i>sync</span></div>
+</div>
+
+<div class="dia">
+  <div class="col-t" style="left:0">On each machine<b>your agents</b></div>
+  <div class="col-t" style="left:372px">Every session<b>the loop</b></div>
+  <div class="col-t" style="left:782px">One synced folder<b>the vault</b></div>
+
+  <div class="card A">
+    <div class="agent"><div class="nm">Claude Code</div><div class="tags"><span class="tg">~/.claude/skills</span><span class="tg">start hook</span><span class="br"></span><span class="tg t">CLAUDE.md → KERNEL</span><span class="tg r">auto-capture</span></div></div>
+    <div class="agent"><div class="nm">Codex<small>Windows · /hooks once</small></div><div class="tags"><span class="tg">~/.agents/skills</span><span class="br"></span><span class="tg t">AGENTS.md → KERNEL</span><span class="tg r">auto-capture</span></div></div>
+        <div class="agent"><div class="nm">Gemini · Antigravity</div><div class="tags"><span class="tg">per project, via /newproject</span><span class="br"></span><span class="tg t">GEMINI.md → KERNEL</span></div></div>
+    <div class="foot">install.sh / install.ps1 wire Claude Code. install-codex.ps1 wires Codex on Windows.</div>
+  </div>
+
+  <div class="card B lt" style="top:26px">
+    <div class="k">① SESSION STARTS</div><div class="t">KERNEL.md and the map load</div>
+    <div class="s">The agent's instruction file points at the vault. The start hook adds <code>3 captures waiting</code>.</div>
+  </div>
+  <div class="card B lt" style="top:196px">
+    <div class="k">② YOU WORK</div><div class="t">The agent reads one page</div>
+    <div class="s">The map says where things live; the agent opens only the page it needs, from disk.</div>
+  </div>
+  <div class="card B lr" style="top:366px">
+    <div class="k">③ SESSION ENDS</div><div class="t">The capture hook writes it down</div>
+    <div class="s">Prompts, files touched, the closing answer. <code>/capture</code> does the same mid-session, in your words.</div>
+  </div>
+
+  <div class="card C">
+    <div class="grp" style="top:18px">LOADS EVERY SESSION</div>
+    <div class="row" style="top:42px"><div class="f"><i style="background:var(--teal)"></i>KERNEL.md</div><div class="d">who you are · your rules · imports the map</div></div>
+    <div class="row" style="top:102px"><div class="f"><i style="background:var(--teal)"></i>wiki/index.md</div><div class="d">the map: one line per page</div></div>
+    <div class="grp" style="top:186px">READ ON DEMAND</div>
+    <div class="row" style="top:212px"><div class="f"><i style="background:var(--teal)"></i>wiki/</div><div class="d">people · projects · concepts · log.md</div></div>
+    <div class="row" style="top:272px"><div class="f"><i style="background:var(--silver)"></i>state/&lt;project&gt;.md</div><div class="d">working state · only inside that project</div></div>
+    <div class="grp" style="top:356px">CAPTURED · NEVER DELETED</div>
+    <div class="row" style="top:382px"><div class="f"><i style="background:var(--red)"></i>raw/inbox/</div><div class="d">new captures, waiting for you</div></div>
+    <div class="row" style="top:442px"><div class="f"><i style="background:var(--red);opacity:.45"></i>raw/&lt;year&gt;/</div><div class="d">filed after ingest · the audit trail</div></div>
+    <div class="foot">_system/ · hooks + skills, synced with the vault</div>
+  </div>
+
+  <svg class="wires" viewBox="0 0 1200 600">
+    <defs>
+      <marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8878"/></marker>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d93f2a"/></marker>
+    </defs>
+    <!-- ① KERNEL + map → loop → agents -->
+    <path d="M798 96 L708 96" stroke="#2f8878" stroke-width="2.2" fill="none" marker-end="url(#at)"/>
+    <text x="752" y="88" text-anchor="middle" class="lab" fill="#2f8878">loads</text>
+    <path d="M372 96 L306 96" stroke="#2f8878" stroke-width="2.2" fill="none" marker-end="url(#at)"/>
+    <!-- ② wiki page → loop → agents -->
+    <path d="M798 266 L708 266" stroke="#2f8878" stroke-width="2.2" fill="none" marker-end="url(#at)"/>
+    <text x="752" y="258" text-anchor="middle" class="lab" fill="#2f8878">reads</text>
+    <path d="M372 266 L306 266" stroke="#2f8878" stroke-width="2.2" fill="none" marker-end="url(#at)"/>
+    <!-- ③ agents → loop → raw/inbox -->
+    <path d="M300 436 L366 436" stroke="#d93f2a" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+    <path d="M702 436 L792 436" stroke="#d93f2a" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+    <text x="748" y="428" text-anchor="middle" class="lab" fill="#d93f2a">writes</text>
+    <!-- ④ /ingest: raw/inbox → wiki -->
+    <path d="M1096 436 C1140 436 1140 436 1140 400 L1140 302 C1140 266 1140 266 1104 266" stroke="#d93f2a" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+    <rect x="1126" y="300" width="28" height="104" rx="8" fill="#fff" stroke="rgba(217,63,42,.35)"/>
+    <text x="1140" y="356" text-anchor="middle" class="lab" fill="#d93f2a" transform="rotate(-90 1140 352)">④ /ingest</text>
+  </svg>
+</div>
+
+<div class="band"><span class="n">⑤</span><p><b>The vault syncs, the reflexes don't.</b> Sync the folder with git, iCloud, Dropbox, Syncthing or Obsidian Sync, and run the installer once on each machine. The start hook tells you when this machine falls behind the vault. You run <b>④ /ingest</b> when you choose: it updates the wiki pages, the map and <code>log.md</code>, then files the capture under <code>raw/&lt;year&gt;/</code>.</p></div>
+
+<div class="hard-t"><span>Hardened for real use</span><hr></div>
+<div class="hard">
+  <div class="h"><b>Watermark, not a flag</b><p><code>ingested_at_turns: N</code> re-queues only a resumed session's new turns.</p></div>
+  <div class="h"><b>Finds filed notes</b><p>Looks through all of <code>raw/</code>, so a resumed session updates its note instead of duplicating it.</p></div>
+  <div class="h"><b>Explicit UTF-8</b><p>Every read and write says <code>utf-8</code>, so Windows cp1252 can't garble text.</p></div>
+  <div class="h"><b>Both prompt shapes</b><p>Plain-string and block-list prompts are both read, so no turn is dropped.</p></div>
+  <div class="h"><b>Drift check</b><p>The start hook flags hooks or skills the vault has that this machine never installed.</p></div>
+</div>
+</div></body></html>
